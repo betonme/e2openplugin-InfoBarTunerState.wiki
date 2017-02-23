@@ -1,5 +1,7 @@
 ## InfoBarTunerState wiki!
 
+**InfoBarTunerState** ein PlugIn von @betonme<br>
+
 Das Plugin "InfoBarTunerState" soll die InfoBar ergänzen und alle aktuellen Aufnahmen, Timer, Streams und PiP übersichtlich darstellen. <br>
 Jede Zeile enthält dabei standardmäßig folgende Informationen:<br>
 Infotyp - Tuner - Sender-Nummer - Sender-Name - Sendungsname - Grafischer Fortschrittsbalken - Verbleibende Zeit / Dauer - Streaming Client
@@ -19,4 +21,3 @@ Zum Beispiel Aufnahme startet, Stream startet
 
 <br>
 Weitere Hinweise folgen noch!!
-
