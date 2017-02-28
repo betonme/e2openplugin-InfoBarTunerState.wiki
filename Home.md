@@ -22,3 +22,6 @@ Jede Zeile enthält dabei standardmäßig folgende Informationen:<br>
 - Verbleibende Zeit / Dauer (verbleibende Zeit bzw. Dauer der Aufnahme)
 - Streaming Client (Name des Clients von dem der Stream abgerufen wird)
 
+Hier ein Beispiel wie die InfoBarTunerState aussieht:
+![](https://github.com/betonme/e2openplugin-InfoBarTunerState/blob/master/wiki/image_einleitung_1.jpg)
+
