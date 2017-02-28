@@ -5,7 +5,8 @@
 <hr>
 <u>Inhaltsverzeichnis</u><br>
 &nbsp; [1. Einleitung]()<br>
-&nbsp; [2. Einstellungen](https://github.com/betonme/e2openplugin-SeriesPlugin/wiki/2.-Installation)<br>
+&nbsp; [2. Installation](https://github.com/betonme/e2openplugin-InfoBarTunerState/wiki/2.-Installation)<br>
+&nbsp; [3. Einstellungen](https://github.com/betonme/e2openplugin-InfoBarTunerState/wiki/3.-Einstellungen)<br>
 <hr>
 
 <u><b>1. Einleitung</b></u>
@@ -21,18 +22,3 @@ Jede Zeile enthält dabei standardmäßig folgende Informationen:<br>
 - Verbleibende Zeit / Dauer (verbleibende Zeit bzw. Dauer der Aufnahme)
 - Streaming Client (Name des Clients von dem der Stream abgerufen wird)
 
-Hier sind einige erste Hinweise zur Nutzung des Plugins "InfoBarTunerState" zu finden.
-
-**Was bedeutet die Option "Mit InfoBar anzeigen"?**<br>
-Egal aus welchem Grund die InfoBar angezeigt wird, IBTS wird automatisch auch angezeigt.
-
-**Was bedeutet die Option "Mit Tastendruck anzeigen"?**<br>
-Diese Option ist nur sinnvoll, wenn die Option "Mit InfoBar anzeigen" deaktiviert ("nein") ist.<br>
-Dann wird IBTS nur angezeigt, wenn die InfoBar per Tastendruck "OK" angezeigt wird.
-
-**Was bedeutet die Option "Beim Sendungswechsel anzeigen"?**<br>
-Die Option sollte besser "Bei einem Ereignis anzeigen" lauten.
-Zum Beispiel Aufnahme startet, Stream startet
-
-<br>
-Weitere Hinweise folgen noch!!
